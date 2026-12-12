@@ -1,0 +1,10 @@
+# Ignore everything, then allow only the files meant to be public.
+# This keeps login files, playlist data and reports out of the repo.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!build.py
+!discover.py
+!match.py
+!spotify_sync.py
